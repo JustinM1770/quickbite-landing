@@ -1,0 +1,98 @@
+---
+const features = [
+  {
+    icon: '⚡',
+    title: 'Entrega ultrarrápida',
+    description: 'Recibe tu comida en un promedio de 30 minutos o menos. Optimizamos cada ruta para máxima eficiencia.'
+  },
+  {
+    icon: '🎯',
+    title: 'Pedidos precisos',
+    description: 'Personaliza cada detalle de tu orden. Sin errores, sin complicaciones, exactamente como lo quieres.'
+  },
+  {
+    icon: '💎',
+    title: 'Calidad premium',
+    description: 'Solo trabajamos con los mejores restaurantes de tu ciudad. Calidad garantizada en cada bocado.'
+  },
+  {
+    icon: '📱',
+    title: 'App intuitiva',
+    description: 'Interfaz diseñada para hacer tu experiencia simple y agradable. Pide en 3 toques.'
+  },
+  {
+    icon: '🔒',
+    title: 'Pago seguro',
+    description: 'Múltiples opciones de pago con la máxima seguridad. Tu información está protegida.'
+  },
+  {
+    icon: '⭐',
+    title: 'Rewards',
+    description: 'Gana puntos con cada pedido y canjéalos por descuentos y beneficios exclusivos.'
+  }
+];
+---
+
+<section id="features" class="py-24 relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <div class="inline-flex items-center px-4 py-2 rounded-full bg-blue-100 text-blue-700 text-sm font-medium mb-4">
+        ✨ Características
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        Todo lo que necesitas
+      </h2>
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+        Una experiencia completa diseñada para que disfrutes tu comida favorita sin complicaciones
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {features.map((feature, index) => (
+        <div class="feature-card group" data-feature={index}>
+          <div class="feature-icon">
+            <span class="text-4xl">{feature.icon}</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">
+            {feature.title}
+          </h3>
+          <p class="text-gray-600">
+            {feature.description}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .feature-card {
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background: white;
+    border: 1px solid rgb(243 244 246);
+    transition: all 0.3s;
+  }
+  
+  .feature-card:hover {
+    background: linear-gradient(to bottom right, white, var(--color-primary-50));
+    border-color: var(--color-primary-200);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+  }
+
+  .feature-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 0.75rem;
+    background: linear-gradient(to bottom right, var(--color-primary-100), var(--color-accent-100));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    transition: transform 0.3s;
+  }
+  
+  .feature-card:hover .feature-icon {
+    transform: scale(1.1);
+  }
+</style>

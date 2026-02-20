@@ -1,0 +1,48 @@
+---
+---
+
+<nav class="fixed top-0 left-0 right-0 z-50 navbar-glass">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16 md:h-20">
+      <div class="flex items-center gap-2">
+        <div class="text-3xl">🍔</div>
+        <span class="text-xl md:text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-500 bg-clip-text text-transparent">
+          QuickBite
+        </span>
+      </div>
+      
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#features" class="nav-link">Características</a>
+        <a href="#how-it-works" class="nav-link">Cómo funciona</a>
+        <a href="#pricing" class="nav-link">Precios</a>
+      </div>
+      
+      <div class="flex items-center gap-4">
+        <button class="hidden md:inline-flex btn-secondary">
+          Iniciar sesión
+        </button>
+        <button class="btn-primary">
+          Descargar App
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .navbar-glass {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(251, 146, 60, 0.1);
+  }
+
+  .nav-link {
+    color: var(--color-gray-700);
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  
+  .nav-link:hover {
+    color: var(--color-primary-600);
+  }
+</style>

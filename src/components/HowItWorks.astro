@@ -1,0 +1,94 @@
+---
+const steps = [
+  {
+    number: '01',
+    title: 'Descarga la app',
+    description: 'Disponible en iOS y Android. Regístrate en segundos y empieza a explorar.',
+    icon: '📲'
+  },
+  {
+    number: '02',
+    title: 'Elige tu favorito',
+    description: 'Navega por cientos de restaurantes y descubre nuevos sabores cada día.',
+    icon: '🍕'
+  },
+  {
+    number: '03',
+    title: 'Pide y relájate',
+    description: 'Confirma tu orden y sigue el seguimiento en tiempo real hasta tu puerta.',
+    icon: '🚀'
+  }
+];
+---
+
+<section id="how-it-works" class="py-24 bg-gradient-to-b from-white to-blue-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <div class="inline-flex items-center px-4 py-2 rounded-full bg-blue-100 text-blue-700 text-sm font-medium mb-4">
+        🎯 Proceso simple
+      </div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        Cómo funciona
+      </h2>
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+        En solo 3 pasos tendrás tu comida favorita en camino
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 relative">
+      <!-- Connection Lines (desktop only) -->
+      <div class="hidden md:block absolute top-24 left-0 right-0 h-0.5 bg-gradient-to-r from-blue-200 via-blue-300 to-blue-200"></div>
+
+      {steps.map((step, index) => (
+        <div class="relative step-card" data-step={index}>
+          <div class="step-circle">
+            <span class="text-5xl">{step.icon}</span>
+          </div>
+          <div class="text-center mt-8">
+            <div class="text-blue-400 font-bold text-lg mb-2">{step.number}</div>
+            <h3 class="text-2xl font-bold mb-3">{step.title}</h3>
+            <p class="text-gray-600">{step.description}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .step-card {
+    text-align: center;
+  }
+
+  .step-circle {
+    position: relative;
+    width: 8rem;
+    height: 8rem;
+    margin: 0 auto;
+    border-radius: 9999px;
+    background: linear-gradient(to bottom right, var(--color-primary-400), var(--color-primary-500));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    transition: transform 0.3s;
+  }
+  
+  .step-circle:hover {
+    transform: scale(1.1);
+  }
+
+  .step-circle::before {
+    position: absolute;
+    inset: 0;
+    border-radius: 9999px;
+    background: white;
+    content: '';
+    margin: 4px;
+  }
+
+  .step-circle span {
+    position: relative;
+    z-index: 10;
+  }
+</style>
